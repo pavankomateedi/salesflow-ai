@@ -4,6 +4,10 @@
 
 The decision core runs offline with no API key. OpenAI is optional and is limited to phrasing, field extraction, and recap review.
 
+![Offline demo: grounded price, objection, escalation, then the dashboard](docs/salesflow-demo.gif)
+
+Recorded locally with Playwright against the built app, with no API keys set. The clip is 39 seconds. Vani quotes Starter $40, Standard $60, and Intensive $90, takes a name and grade, handles a price objection, and escalates when the caller asks for a person. The dashboard then shows that live call (PII-redacted transcript) and the synthetic A/B table at 200 calls per variant, which is why those p-values differ from the n=300 table below.
+
 ## The problem
 
 A sales agent that talks to real prospects loses trust when it invents a price, offers a discount it is not allowed to give, or pushes a close on someone who is not a fit. Fluent speech is the easy part. The work is deciding when the agent may act alone, when it must hand off, and proving that behavior with measurements.
